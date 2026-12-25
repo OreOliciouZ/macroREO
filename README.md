@@ -18,7 +18,7 @@
 MacroREO has been completely rewritten in native C# to deliver a seamless Windows experience that eliminates the bloat of traditional recorders.
 
 - **Instantaneous Launch:** Zero load time. By leveraging the native Windows environment, the UI pops up the millisecond you click it.
-- **Ultra-Lightweight:** At just **~402 KB**, it provides heavy-duty functionality in a tiny package without external dependencies.
+- **Ultra-Lightweight:** At just **~418 KB**, it provides heavy-duty functionality in a tiny package without external dependencies.
 - **Structured Logging:** The custom `.oreo` format utilizes clean JSON pathing with dedicated `start` and `finish` markers for perfect timing accuracy.
 
 ---
