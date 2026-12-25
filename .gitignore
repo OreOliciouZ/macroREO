@@ -1,7 +1,10 @@
 # --- IDE & System ---
+.github/
+.vscode/
 assets/
 bin/
 obj/
+release_out/
 *.user
 *.suo
 *.userosscache
@@ -13,8 +16,10 @@ macroREO.ico
 desktop.ini
 version.txt
 
-# --- CODE ---
+# --- CODE & SCRIPTS ---
 *.cs
 *.xaml
 *.csproj
 *.sln
+release.bat
+release.ps1
